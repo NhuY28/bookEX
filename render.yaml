@@ -1,0 +1,5 @@
+# Resources are created manually in the Render Dashboard; see README.md.
+# Keep this valid empty Blueprint so an old linked Blueprint cannot provision
+# resources from this file. Removing definitions does not delete resources.
+services: []
+databases: []
